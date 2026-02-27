@@ -1,0 +1,1 @@
+file and add a simple placeholder comment: // Hardware abstraction layer for STM32WB55 M0+ coprocessor pending NDA clearance.
